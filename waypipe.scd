@@ -136,7 +136,7 @@ compressible as images containing pictures.
 		Use VP9 encoded video.
 
 	*av1*
-		Use VP9 encoded video.
+		Use AV1 encoded video.
 
 	*sw*, *swenc*, *swdec*
 		Use software encoding or decoding, when available.
@@ -259,7 +259,7 @@ for efficient inter-vm communication. The following scenarios are supported:
 In this example waypipe server connects to a virtual machine with CID 3 on port 1234.
 
 - Running applications in a guest virtual machine from other guest virtual machines.
-When running both client and server in virtual machines it is possble to enable the
+When running both client and server in virtual machines it is possible to enable the
 VMADDR_FLAG_TO_HOST flag for sibling communication by prefixing the CID with an s:
 
 ```
@@ -309,7 +309,7 @@ libraries.
 to the resulting network traffic may, by studying the size and timing of
 packets, learn information about the user's interaction with a Wayland client
 proxied through *waypipe ssh*. For example: a lack of activity suggests the
-user is not currently using the application, while an intermittant stream of
+user is not currently using the application, while an intermittent stream of
 messages from the compositor to the client may indicate mouse movement (or
 maybe something else: the contents of the messages are protected by *ssh*.)
 
